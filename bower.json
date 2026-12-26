@@ -1,6 +1,6 @@
 {
   "name": "pdfjs-dist-viewer-min",
-  "description": "Generic minified build of Mozilla's PDF.js library including the viewer component.",
+  "description": "DEPRECATED: use pdfjs-dist or the Mozilla PDF.js releases instead. Generic minified build of Mozilla's PDF.js library including the viewer component.",
   "authors": [
     "Mozilla"
   ],
